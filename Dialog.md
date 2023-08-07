@@ -1,0 +1,1 @@
+dialog(2, 'name', 'text')
